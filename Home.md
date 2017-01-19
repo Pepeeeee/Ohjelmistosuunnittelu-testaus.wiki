@@ -14,4 +14,4 @@ Tämä on harjoitustyön etusivu
 
 * Pepeeeee / Petri Penttinen
 * Versionumero 1.0.0
-* [Linkki vaatimusmäärittelyyn](ASD)
+* [Linkki vaatimusmäärittelyyn](Vaatimusmäärittelyt)
