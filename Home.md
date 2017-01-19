@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![OMAKUVA](http://1.bp.blogspot.com/-HEN7IpgwTD0/Vjqa0whinEI/AAAAAAAADK4/ZnVOyKBYxdQ/s640/Cool-Bunny-Fb-Profile-Pictures.jpg)
+![OMAKUVA](http://orig12.deviantart.net/0c86/f/2013/146/f/2/profile_picture_by_a_small_loss_of_life-d66mdit.png)
 
 
 ### Tiedot
