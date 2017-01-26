@@ -52,7 +52,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-![vertainen](https://i.imgur.com/SZQCTtS.png)
+![vertainen](https://i.imgur.com/SZQCTtS.png) ![vertainen](https://i.imgur.com/SZQCTtS.png) ![vertainen](https://i.imgur.com/SZQCTtS.png)
 ### Maissi Toivonen
 ### Ikä 20v
 
