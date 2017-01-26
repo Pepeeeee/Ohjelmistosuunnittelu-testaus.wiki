@@ -52,9 +52,12 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-![vertainen](https://i.imgur.com/SZQCTtS.png) ![vertainen](https://i.imgur.com/SZQCTtS.png) ![vertainen](https://i.imgur.com/SZQCTtS.png)
-### Maissi Toivonen
-### Ikä 20v
+![vertainen](https://i.imgur.com/SZQCTtS.png) 
+### Maissi Toivonen 20v
+Maissi on Tieto- ja viestintätekniikan 3.vuoden opiskelija
+
+ * jotain
+
 
 
 ## Sidosryhmäkuva (Stakeholder map)
