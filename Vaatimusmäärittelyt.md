@@ -70,7 +70,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 Opinnäytetyöntarkastussysteemin on suunniteltu ensisijaisesti seuraaville käyttäjille:
 1.ONT-ohjaajalle, 2.ONT-ohjaajalle, Tilaajalle, vertaiselle ja tietenkin itsearvioinnin tekevälle opiskelijalle
-(kuvattu ''MINÄ'' nimimerkillä). 
+(kuvattu ''MINÄ'' nimimerkillä). Mukaan on myös huomioitu mahdollinen haitantekijä.
 
 ![](https://i.imgur.com/iCAzKOZ.png)
 
