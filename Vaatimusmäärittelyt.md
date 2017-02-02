@@ -45,15 +45,15 @@ Kun painan että versio 1.0 on valmis, voin alkaa saamaan arvioja.Teen itsearvio
 
 Kirjautumiskerta V1.0 palautuksen jälkeen: Näen että olen saanut kaikilta muilta arvioinnit eli nyt minulla on yhteensä 5. arviointia, ja niiden laskettu keskiarvo. Sitten vain tulostan työn ja lähden väittelemään siitä. 
 
-*1. Ohjaaja: Kirjaudun palveluun, siellä odottaa kaikkien minulle määrättyjen oppilaiden opinnäytetyöt. Yhdessä on keltainen valo mikä tarkoittaa että se on ladattu sinne ja se on 'valmis tarkastettavaksi.' Luen koko tekstin ja kirjoitan samalla kommentteja kommenttipalstaan. Ilmoitan oppilaalle että kommentit on tehty ja voit alkaa tekemään 0.02 versiota.(tätä jatkuu aina versioon 1.00 asti.)
+* 1. Ohjaaja: Kirjaudun palveluun, siellä odottaa kaikkien minulle määrättyjen oppilaiden opinnäytetyöt. Yhdessä on keltainen valo mikä tarkoittaa että se on ladattu sinne ja se on 'valmis tarkastettavaksi.' Luen koko tekstin ja kirjoitan samalla kommentteja kommenttipalstaan. Ilmoitan oppilaalle että kommentit on tehty ja voit alkaa tekemään 0.02 versiota.(tätä jatkuu aina versioon 1.00 asti.)
 
 Ilmoitan 2. Ohjaajalle että työ on melkein valmis. Teen ONT arvioinnin.
 
-*2. Ohjaaja: Olen saanut viestin että työ on melkein valmis joten katsonpas miltä se näyttää ja lisään omia kommentteja jos tarves ja teen arvioinnin jos ei ollut kommentoitavaa.
+* 2. Ohjaaja: Olen saanut viestin että työ on melkein valmis joten katsonpas miltä se näyttää ja lisään omia kommentteja jos tarves ja teen arvioinnin jos ei ollut kommentoitavaa.
 
-*Tilaaja: Kirjaudun palveluun, olen keskustellut oppilaan kanssa että mitä hänen pitäisi tehdä ja hän on kuulemma tehnyt työtä käskettyä. Pystyn lukemaan version 0.01 ONT:stä ja pystyn kommentoimaan mikä siinä on vielä puutteellista. Pystyn tekemään arvioinnin jos en kommentoi mitään negatiivistä.
+* Tilaaja: Kirjaudun palveluun, olen keskustellut oppilaan kanssa että mitä hänen pitäisi tehdä ja hän on kuulemma tehnyt työtä käskettyä. Pystyn lukemaan version 0.01 ONT:stä ja pystyn kommentoimaan mikä siinä on vielä puutteellista. Pystyn tekemään arvioinnin jos en kommentoi mitään negatiivistä.
 
-*Vertainen: Kirjaudun palveluun. Siellä on kaverin opinnäytetyö V0.99 ja pystyn tekemään arviointini. Teen arvioinnin ja kirjaudun ulos.
+* Vertainen: Kirjaudun palveluun. Siellä on kaverin opinnäytetyö V0.99 ja pystyn tekemään arviointini. Teen arvioinnin ja kirjaudun ulos.
 
 
 
