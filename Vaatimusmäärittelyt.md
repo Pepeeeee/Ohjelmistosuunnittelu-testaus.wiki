@@ -69,7 +69,7 @@ Opinnäytetyöntarkastussysteemin käyttäjä.
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona huono ja hidas läppäri.
+Koulussa käytössä monipuoliset tietotekniset välineet. Kotona huono ja hidas läppäri.
 
 ## Sidosryhmäkuva (Stakeholder map)
 
