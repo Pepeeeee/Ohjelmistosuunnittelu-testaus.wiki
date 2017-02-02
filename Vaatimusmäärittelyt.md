@@ -89,7 +89,7 @@ Opinnäytetyöntarkastussysteemin ensisijainen käyttäjä.
 
 Koulussa käytössä monipuoliset tietotekniset välineet. Kotona hän ei töitä tee koska koulussakaan ei saa nukkua.
 
-https://i.imgur.com/ZCrPBJu.png
+![Opinnäytetyövastaava](https://i.imgur.com/ZCrPBJu.png)
 
 * Sisi 'Koulutusvastaava' Lisko
 * Hän on 64-vuotias JAMK opettaja, häärii pääasiassa oppilaiden opinnäytetöiden kanssa.
