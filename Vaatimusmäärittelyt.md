@@ -71,7 +71,7 @@ Opinnäytetyöntarkastussysteemin käyttäjä.
 
 Koulussa käytössä monipuoliset tietotekniset välineet. Kotona huono ja hidas läppäri.
 
-![1. Ohj](https://www.imgur.com/27kewxO)
+![1. Ohj](https://i.imgur.com/27kewxO.png)
 
   * Maissi Tuomainen
   * Maissi on 20 vuotias tieto- ja viestintätekniikan opiskelija. 
