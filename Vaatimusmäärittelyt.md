@@ -71,6 +71,26 @@ Opinnäytetyöntarkastussysteemin käyttäjä.
 
 Koulussa käytössä monipuoliset tietotekniset välineet. Kotona huono ja hidas läppäri.
 
+![1. Ohj]( https://imgur.com/bnYMCjJ)
+
+  * Maissi Tuomainen
+  * Maissi on 20 vuotias tieto- ja viestintätekniikan opiskelija. 
+  * Hän valmistuu vuoden päästä JAMK:sta Tietoturvaguruksi.
+  * Hän pitää opiskelusta ja Paavo Nelimarkan tunneista. Hän lukee kirjoja ja kirjoittaa fan fictionia 
+    Paavosta vapaa-ajallaan.
+
+  * Arvo: Ujo, Ahkera.
+
+
+### Ryhmä/segmentti:
+
+Opinnäytetyöntarkastussysteemin käyttäjä.
+
+### Välineet ja vehkeet:
+
+Koulussa käytössä monipuoliset tietotekniset välineet. Kotona huono ja hidas läppäri.
+
+
 ## Sidosryhmäkuva (Stakeholder map)
 
 Opinnäytetyöntarkastussysteemin on suunniteltu ensisijaisesti seuraaville käyttäjille:
