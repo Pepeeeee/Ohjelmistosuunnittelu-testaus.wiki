@@ -89,6 +89,20 @@ Opinnäytetyöntarkastussysteemin ensisijainen käyttäjä.
 
 Koulussa käytössä monipuoliset tietotekniset välineet. Kotona hän ei töitä tee koska koulussakaan ei saa nukkua.
 
+https://i.imgur.com/ZCrPBJu.png
+
+* Sisi 'Koulutusvastaava' Lisko
+* Hän on 64-vuotias JAMK opettaja, häärii pääasiassa oppilaiden opinnäytetöiden kanssa.
+* Kukaan ei tiedä milloin hän aloitti työt JAMK:lla koska hän on vanhin opettaja mitä meillä on.
+* Ei pidä teknologiasta. Hän ennusti maailmanlopun vuodelle 2012 ja kannatti teoriaa jonka mukaan interenet loppuu maailmasta.
+
+### Ryhmä/segmentti:
+
+Lähinnä pyörii taustalla ja auttelee oppilaan alkuun opinnäyte työssään, mahdollisesti käyttää tuotettamme.
+
+### Välineet ja vehkeet:
+
+Koulussa käytössä monipuoliset tietotekniset välineet. Kotona hänen teknisin laite on helmitaulu.
 
 ## Sidosryhmäkuva (Stakeholder map)
 
