@@ -24,7 +24,7 @@ Ohjelmistosuunnittelu ja -testaus kurssille tehty tuotteen Vaatimusmäärittelyt
 
 ### Palvelukuvaus
 
-Tämä palvelu mahdollistaa opinnäytetyön nopean, kivuttoman ja helpon tarkastuksen ja mahdollistaa oppilaalle (asiakkaalle) hyvä ja parannellun kokemuksen ONT:n palautuksesta. Ennen se on ollut hidasta ja hirveää paperisotaa, mutta tämän ohjelman avulla ONT:n palautus ja tarkistus on helppoa ja hauskaa oppilaalle ja opettajalle
+Tämä palvelu mahdollistaa opinnäytetyön nopean, kivuttoman ja helpon tarkastuksen ja mahdollistaa oppilaalle (asiakkaalle) hyvä ja parannellun kokemuksen ONT:n palautuksesta. Ennen se on ollut hidasta ja hirveää paperisotaa, mutta tämän ohjelman avulla ONT:n palautus ja tarkistus on helppoa ja hauskaa oppilaalle ja opettajalle.
 
 ### Vaatimusmäärittelytyön tilaaja
 
