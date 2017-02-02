@@ -72,23 +72,22 @@ Opinnäytetyöntarkastussysteemin käyttäjä.
 Koulussa käytössä monipuoliset tietotekniset välineet. Kotona huono ja hidas läppäri.
 
 ![1. Ohj](https://i.imgur.com/27kewxO.png)
-   #1. Ohj
-  * Maissi Tuomainen
-  * Maissi on 20 vuotias tieto- ja viestintätekniikan opiskelija. 
-  * Hän valmistuu vuoden päästä JAMK:sta Tietoturvaguruksi.
-  * Hän pitää opiskelusta ja Paavo Nelimarkan tunneista. Hän lukee kirjoja ja kirjoittaa fan fictionia 
-    Paavosta vapaa-ajallaan.
+#1. Ohj
+  * Kati Uotinen
+  * Kati on 35 vuotias tieto- ja viestintätekniikan opettaja. 
+  * Hän on opettanut JAMK:ssa jo viisi vuotta ja on turhautunut opinnäytetöiden hankalaan tarkastukseen koska hänellä ei ole aikaa.
+  * Hän pitää kaikista mahdollisista netflix sarjoista ja viettää suurimman osan perjantai-illoista baareissa.
 
-  * Arvo: Ujo, Ahkera.
+  * Arvo: Lauleskelija, Sohvaperuna.
 
 
 ### Ryhmä/segmentti:
 
-Opinnäytetyöntarkastussysteemin käyttäjä.
+Opinnäytetyöntarkastussysteemin ensisijainen käyttäjä.
 
 ### Välineet ja vehkeet:
 
-Koulussa käytössä monipuoliset tietotekniset välineet. Kotona huono ja hidas läppäri.
+Koulussa käytössä monipuoliset tietotekniset välineet. Kotona hän ei töitä tee koska koulussakaan ei saa nukkua.
 
 
 ## Sidosryhmäkuva (Stakeholder map)
