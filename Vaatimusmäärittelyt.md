@@ -101,6 +101,8 @@ Opinnäytetyöntarkastussysteemin on suunniteltu ensisijaisesti seuraaville käy
 
 ## Asiakaspolku (Customer Journey)
 
+![](https://i.imgur.com/d94SmjH.png)
+
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
