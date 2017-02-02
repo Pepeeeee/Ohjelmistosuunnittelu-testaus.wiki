@@ -49,7 +49,7 @@ Kirjautumiskerta V1.0 palautuksen jälkeen: Näen että olen saanut kaikilta mui
 
 Ilmoitan 2. Ohjaajalle että työ on melkein valmis. Teen ONT arvioinnin.
 
-* 2. Ohjaaja: Olen saanut viestin että työ on melkein valmis joten katsonpas miltä se näyttää ja lisään omia kommentteja jos tarves ja teen arvioinnin jos ei ollut kommentoitavaa.
+* .2. Ohjaaja: Olen saanut viestin että työ on melkein valmis joten katsonpas miltä se näyttää ja lisään omia kommentteja jos tarves ja teen arvioinnin jos ei ollut kommentoitavaa.
 
 * Tilaaja: Kirjaudun palveluun, olen keskustellut oppilaan kanssa että mitä hänen pitäisi tehdä ja hän on kuulemma tehnyt työtä käskettyä. Pystyn lukemaan version 0.01 ONT:stä ja pystyn kommentoimaan mikä siinä on vielä puutteellista. Pystyn tekemään arvioinnin jos en kommentoi mitään negatiivistä.
 
