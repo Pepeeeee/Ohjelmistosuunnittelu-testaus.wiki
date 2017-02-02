@@ -204,3 +204,4 @@ ER-kaavio
 
 *Lähteet*
 
+No vittu omasta päästäni
