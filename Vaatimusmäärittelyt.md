@@ -118,7 +118,7 @@ Opinnäytetyöntarkastussysteemin on suunniteltu ensisijaisesti seuraaville käy
 (kuvattu ''MINÄ'' nimimerkillä). Mukaan on myös huomioitu mahdollinen haitantekijä.
 
 ![](https://i.imgur.com/iCAzKOZ.png)
-![](https://goo.gl/DMMHi9)
+
 
 ## Asiakaspolku (Customer Journey)
 
