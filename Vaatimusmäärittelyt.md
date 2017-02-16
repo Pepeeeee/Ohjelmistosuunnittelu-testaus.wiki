@@ -113,6 +113,25 @@ Koulussa käytössä monipuoliset tietotekniset välineet. Kotona hänen teknisi
 
 ![](https://www.draw.io/?chrome=0&lightbox=1&target=blank&highlight=0000ff&edit=_blank&layers=1&title=Untitled%20Diagram.xml#RjZNNb8IwDIZ%2FTa9Tm2gbZwpsF6RJHHZEoTVphFNHIYyyX7%2FQJP0QQlqlRu5jO3ZepxkvdfdhhWm2VANmLK%2B7jK8yxt4Xb369g1sEBQ9AWlUHVIxgp34hwjzSi6rhPAt0ROiUmcOK2hYqN2PCWrrOw46E86pGSHgAu0rgI%2F1WtWsCXbzmI%2F8EJZtUucij5yCqk7R0aWO9jPFj%2FwS3FmmvGH9uRE3XCeLrjJeWyAVLdyXgXdokW8jbPPEOfVto3X8SWEj4EXiB1HHfl7slLZTuxVo2TqMnhTdRHACXw1FLQrJ9cDosX8asldLSV0d18GuFyuyFdd40QMYXYJsvheT2W9HuC7bo%2FPtiWhmbAuuge3qwYpDL30IgDc7efEhKSBOJNzCN7jqOk6WQZjLKAYp4heSw9SijN6KS6XOcWO%2Bb%2FBV8%2FQc%3D)
 
+#1. Tilaaja
+  * Jorma Pitkänen
+  * Kati on 51 vuotias rahanahne bisneshai. 
+  * Hän tienasi miljoona-omaisuutensa 70 luvulla pyörittämällä suurehkoa 'deittipalvelua'.
+  * Hän on työnarkomaani. Perhettä ei ole eikä tule, aikoo kuolla yksin.
+
+  * Arvo: Menestyjä ja bisnesguru. Nero, ei muuten olisi pyytänyt minulta tätä tuotetta.
+
+
+### Ryhmä/segmentti:
+
+Opinnäytetyön tilaaja, eli aihe on todella lähellä hänen sydäntään koska se tuo hänelle miljoonia.
+
+### Välineet ja vehkeet:
+
+Työpaikalla, kotona ja kesämökillä uusimmat ja parhaimmat vehkeet mitä rahalla saa.
+
+
+
 ## Sidosryhmäkuva (Stakeholder map)
 
 Opinnäytetyöntarkastussysteemin on suunniteltu ensisijaisesti seuraaville käyttäjille:
