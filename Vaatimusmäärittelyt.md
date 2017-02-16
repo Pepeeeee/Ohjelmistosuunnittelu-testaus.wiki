@@ -111,6 +111,8 @@ Lähinnä pyörii taustalla ja auttelee oppilaan alkuun opinnäyte työssään, 
 
 Koulussa käytössä monipuoliset tietotekniset välineet. Kotona hänen teknisin laite on helmitaulu.
 
+![](https://www.draw.io/?chrome=0&lightbox=1&target=blank&highlight=0000ff&edit=_blank&layers=1&title=Untitled%20Diagram.xml#RjZNNb8IwDIZ%2FTa9Tm2gbZwpsF6RJHHZEoTVphFNHIYyyX7%2FQJP0QQlqlRu5jO3ZepxkvdfdhhWm2VANmLK%2B7jK8yxt4Xb369g1sEBQ9AWlUHVIxgp34hwjzSi6rhPAt0ROiUmcOK2hYqN2PCWrrOw46E86pGSHgAu0rgI%2F1WtWsCXbzmI%2F8EJZtUucij5yCqk7R0aWO9jPFj%2FwS3FmmvGH9uRE3XCeLrjJeWyAVLdyXgXdokW8jbPPEOfVto3X8SWEj4EXiB1HHfl7slLZTuxVo2TqMnhTdRHACXw1FLQrJ9cDosX8asldLSV0d18GuFyuyFdd40QMYXYJsvheT2W9HuC7bo%2FPtiWhmbAuuge3qwYpDL30IgDc7efEhKSBOJNzCN7jqOk6WQZjLKAYp4heSw9SijN6KS6XOcWO%2Bb%2FBV8%2FQc%3D)
+
 ## Sidosryhmäkuva (Stakeholder map)
 
 Opinnäytetyöntarkastussysteemin on suunniteltu ensisijaisesti seuraaville käyttäjille:
