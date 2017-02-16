@@ -178,7 +178,7 @@ Opinnäytetyöntarkastussysteemin on suunniteltu ensisijaisesti seuraaville käy
 
 ## Palvelu MockUp-prototyyppi
 
-
+[KYLLÅ LÖYTYY](https://www.fluidui.com/editor/live/livePreview/cF9MWnFyUW1Bb3F6ekgyVU8xd2ZFdGRUaUZOZzdPVEwzeg==)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
