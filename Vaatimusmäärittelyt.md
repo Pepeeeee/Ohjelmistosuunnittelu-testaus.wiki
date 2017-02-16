@@ -156,24 +156,26 @@ Opinnäytetyöntarkastussysteemin on suunniteltu ensisijaisesti seuraaville käy
 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
+Tietokone jossa netti
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-
+Pitää osata lukea
 
 ### Suorituskyky? (Performance)
-
+Riippuen ONT:n koosta
 
 
 ### Luotettavuus?
 
+salasanan takana
 
 
 ### Tietoturva?
-
+salasanan takana
 
 ### Käytettävyys
 
+Heleppo
 
 
 ## Palvelu MockUp-prototyyppi
@@ -186,12 +188,11 @@ Opinnäytetyöntarkastussysteemin on suunniteltu ensisijaisesti seuraaville käy
 
 
 
-## Julkaisun suunnitelma
-
-
 
 
 # Palvelun/ohjelmiston arkkitehtuuri 
+
+![tämäköhän](http://i.imgur.com/9Yp2sxR.png)
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
 
@@ -201,6 +202,8 @@ Opinnäytetyöntarkastussysteemin on suunniteltu ensisijaisesti seuraaville käy
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
 
 ### Ylläpito (Maintenance)
+
+Standalone
 
 ### Yleinen tietokantakuvaus (Database ER-diagram)
 
