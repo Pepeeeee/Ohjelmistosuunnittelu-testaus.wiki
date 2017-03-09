@@ -111,7 +111,7 @@ Lähinnä pyörii taustalla ja auttelee oppilaan alkuun opinnäyte työssään, 
 
 Koulussa käytössä monipuoliset tietotekniset välineet. Kotona hänen teknisin laite on helmitaulu.
 
-![Tilaaja](http://student.labranet.jamk.fi/~K1735/ttzc0800-harkat/h1/Capture1111.PNG)
+![Tilaaja](https://github.com/Pepeeeee/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/images/Untitled%20Diagram.png?raw=true)
 
 #1. Tilaaja
   * Jorma Pitkänen
