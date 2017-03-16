@@ -179,6 +179,10 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ![](https://github.com/Pepeeeee/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/images/usecase.png?raw=true)
 
+## Opiskelijan käyttötapaus.
+
+![](https://github.com/Pepeeeee/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/images/Minausecase.png?raw=true)
+
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 Tietokone jossa netti
 
