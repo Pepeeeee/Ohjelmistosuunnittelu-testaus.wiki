@@ -209,31 +209,31 @@ Heleppo
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-# Ominaisuus 
-
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+# Ominaisuus 1
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Palveuun kirjautumiseen vaadittavat tunnukset saadaan opinnäytetyön aiheen valinnan yhteydessä.
 
+### Use Case
 
-### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
+* Puhelu 1. ONT-ohjaajalle. Sieltä käyttäjille tunnukset.
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+#ominaisuus 2
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
+### Kuvaus
 
+Opinnäytetyön lataaminen nettiin. 
 
+### Use Case
+
+Käyttäjä (oppilas) valitsee opinnäytetyön, word-tiedostona ja menee omalle sivulleen palvelussa ja painaa että 'lataa työn nettiin.'
 
 # Palvelun/ohjelmiston arkkitehtuuri 
 
 ![tämäköhän](http://i.imgur.com/9Yp2sxR.png)
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
-
 
 
 
