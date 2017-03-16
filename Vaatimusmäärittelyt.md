@@ -240,33 +240,10 @@ Käyttäjä (oppilas) valitsee opinnäytetyön, word-tiedostona ja menee omalle 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
 
 
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
 ### Ylläpito (Maintenance)
 
 Standalone
 
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-
-
-# Testauksen vaatimukset (Testing requirements)
-
-### Testattavuus
-
-
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-
-### Dokumentit, standardit ja lähteet
 
 
 *Lähteet*
