@@ -223,7 +223,7 @@ Palveuun kirjautumiseen vaadittavat tunnukset saadaan opinnäytetyön aiheen val
 
 * Puhelu 1. ONT-ohjaajalle. Sieltä käyttäjille tunnukset.
 
-#ominaisuus 2
+# Ominaisuus 2
 
 ### Kuvaus
 
