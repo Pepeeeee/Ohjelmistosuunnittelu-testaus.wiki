@@ -59,6 +59,25 @@ Ilmoitan 2. Ohjaajalle että työ on melkein valmis. Teen ONT arvioinnin.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
+![Minä](https://github.com/Pepeeeee/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/images/asdasd.png?raw=true)
+## MINÄ
+  * PETRI PENTTINEN
+  * Petri on 23 vuotias tieto- ja viestintätekniikan opiskelija. 
+  * Opiskelee on JAMK:ssa Kolmatta vuottaan ja opinnäytetyö pitäisi kohta palauttaa. Opinnäytetyö on hyvällä mallilla.
+  * Hän pitää kaikista mahdollisista peleistä ja viettää kaiken aikansa kotonaan.
+
+  * Arvo: Naistenmies, 1337-Gamer.
+
+
+### Ryhmä/segmentti:
+
+Opinnäytetyöntarkastussysteemin ensisijainen käyttäjä.
+
+### Välineet ja vehkeet:
+
+Koulussa käytössä monipuoliset tietotekniset välineet. Kotona hän ei töitä tee koska koulussakaan ei saa nukkua.
+
+
 ![vertainen](https://i.imgur.com/SZQCTtS.png) 
 
   * Maissi Tuomainen
