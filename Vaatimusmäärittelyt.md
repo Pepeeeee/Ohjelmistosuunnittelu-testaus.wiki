@@ -113,7 +113,7 @@ Koulussa käytössä monipuoliset tietotekniset välineet. Kotona hänen teknisi
 
 ![Tilaaja](https://github.com/Pepeeeee/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/images/Untitled%20Diagram.png?raw=true)
 
-#1. Tilaaja
+## Tilaaja
   * Jorma Pitkänen
   * Kati on 51 vuotias rahanahne bisneshai. 
   * Hän tienasi miljoona-omaisuutensa 70 luvulla pyörittämällä suurehkoa 'deittipalvelua'.
