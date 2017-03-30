@@ -105,12 +105,14 @@ Tietokone jossa netti
 ### Luotettavuus?
 
 | Luotettavuus | gategoria | vastaaja|
+|:-:|:-:|:-:|
 | Palvelu on suojattu salasanalla |Turvallisuus | sinä itse |
 | Palvelussa on virustorjunta ohjelma | turvallisuus | google |
 
 
 ### Käytettävyys
 | Käytettävyys |
+|:-:|
 | Helppo |
 | Yksinkertainen|
 | kuten sinäkin |
