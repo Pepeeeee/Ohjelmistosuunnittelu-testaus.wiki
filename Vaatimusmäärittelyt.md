@@ -125,25 +125,10 @@ Tietokone jossa netti
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-# Ominaisuus 1
+* [Ominaisuus 1](https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Ominaisuus-1)
 
-### Kuvaus
+* [Ominaisuus 2](https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Ominaisuus-2)
 
-Palveuun kirjautumiseen vaadittavat tunnukset saadaan opinnäytetyön aiheen valinnan yhteydessä.
-
-### Use Case
-
-* Puhelu 1. ONT-ohjaajalle. Sieltä käyttäjille tunnukset.
-
-# Ominaisuus 2
-
-### Kuvaus
-
-Opinnäytetyön lataaminen nettiin. 
-
-### Use Case
-
-Käyttäjä (oppilas) valitsee opinnäytetyön, word-tiedostona ja menee omalle sivulleen palvelussa ja painaa että 'lataa työn nettiin.'
 
 # Palvelun/ohjelmiston arkkitehtuuri 
 
