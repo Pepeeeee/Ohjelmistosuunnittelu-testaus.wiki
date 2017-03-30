@@ -87,23 +87,33 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 Tietokone jossa netti
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-Pitää osata lukea
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| GENREQ001 | Pitää osata käyttää tietokonetta | Muut vaatimukset | käyttäjä itse | 
+| GENREQ002 | Palvelu on myös englanniksi | Muut vaatimukset | Petri Penttinen | 
+| GENREQ003 | Pitää toimia mobiililaitteella | Muut Vaatimukset | Koodari | 
+| GENREQ004 | Pitää toimia kaikilla selaimilla | Muu vaatimus | Koodari Penttinen | 
 
 ### Suorituskyky? (Performance)
-Riippuen ONT:n koosta
+| Performanssi | gategoria |
+|:-:|:-:|:-:|:-:|
+| PERV1 | Ei saa kaatua | Suorituskyky |
+| PERV2 | Ei hidastu | Suorituskyky |  
+| PERV3 | Kestää 1000 käyttäjän samanaikaisen toiminnan| Suorituskyky | 
 
 
 ### Luotettavuus?
 
-salasanan takana
+| Luotettavuus | gategoria | vastaaja|
+| Palvelu on suojattu salasanalla |Turvallisuus | sinä itse |
+| Palvelussa on virustorjunta ohjelma | turvallisuus | google |
 
-
-### Tietoturva?
-salasanan takana
 
 ### Käytettävyys
-
-Heleppo
+| Käytettävyys |
+| Helppo |
+| Yksinkertainen|
+| kuten sinäkin |
 
 
 ## Palvelu MockUp-prototyyppi
