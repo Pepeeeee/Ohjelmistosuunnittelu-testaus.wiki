@@ -96,7 +96,7 @@ Tietokone jossa netti
 
 ### Suorituskyky? (Performance)
 | Performanssi | gategoria |
-|:-:|:-:|:-:|:-:|
+|:-:|:-:|
 | PERV1 | Ei saa kaatua | Suorituskyky |
 | PERV2 | Ei hidastu | Suorituskyky |  
 | PERV3 | Kestää 1000 käyttäjän samanaikaisen toiminnan| Suorituskyky | 
@@ -104,9 +104,9 @@ Tietokone jossa netti
 
 ### Luotettavuus?
 
-| Luotettavuus | gategoria | vastaaja|
+| Luotettavuus | gategoria | vastaaja |
 |:-:|:-:|:-:|
-| Palvelu on suojattu salasanalla |Turvallisuus | sinä itse |
+| Palvelu on suojattu salasanalla | Turvallisuus | sinä itse |
 | Palvelussa on virustorjunta ohjelma | turvallisuus | google |
 
 
