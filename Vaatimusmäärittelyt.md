@@ -57,7 +57,7 @@ Ilmoitan 2. Ohjaajalle että työ on melkein valmis. Teen ONT arvioinnin.
 
 
 ## Asiakasprofiilit
-[](https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Profiilikuvaukset)
+[profiilit](https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Profiilikuvaukset)
 ## Sidosryhmäkuva (Stakeholder map)
 
 Opinnäytetyöntarkastussysteemin on suunniteltu ensisijaisesti seuraaville käyttäjille:
