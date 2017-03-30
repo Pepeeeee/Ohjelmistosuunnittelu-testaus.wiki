@@ -24,8 +24,8 @@ Arviointitsydeemit
   * 4   Joku jolla on lupa lukea se,  lukee sen ja kommentoi sitä
   * -
   * -
-  *(toisiksi viimeinen step) Arvioijat eivät ole kukaan antanut negatiivistä commenttia vaan ovat antaneet oman arvionsa ja oppilaalle tulee tästä viesti.
-  *(viimeinen step) Oppilas saa viestin kun kaikki muut ovat arvioineet hänen valmiin työnsä, oppilas tekee itsearvion ja lähettää työn valmiina eteenpäin.
+  * (toisiksi viimeinen step) Arvioijat eivät ole kukaan antanut negatiivistä commenttia vaan ovat antaneet oman arvionsa ja oppilaalle tulee tästä viesti.
+  * (viimeinen step) Oppilas saa viestin kun kaikki muut ovat arvioineet hänen valmiin työnsä, oppilas tekee itsearvion ja lähettää työn valmiina eteenpäin.
 
 ### Poikkeukset
  
