@@ -3,5 +3,4 @@
 Opinnäytetyön lataaminen nettiin. 
 
 ### Use Case
-
-Käyttäjä (oppilas) valitsee opinnäytetyön, word-tiedostona ja menee omalle sivulleen palvelussa ja painaa että 'lataa työn nettiin.'
+[Usecase] (https://raw.githubusercontent.com/Pepeeeee/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/master/images/USECEISSI1.png)
