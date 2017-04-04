@@ -145,12 +145,18 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 * [Ominaisuus 2](https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Ominaisuus-2)
 
+## Testitapaukset
+
+* [Testi1]()
+* [Testi2]()
+* [Testi3]()
+* [Testi4]()
+* [Testi5]()
+
 
 # Palvelun/ohjelmiston arkkitehtuuri 
 
 ![tämäköhän](http://i.imgur.com/9Yp2sxR.png)
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
 
 
 ### Ylläpito (Maintenance)
