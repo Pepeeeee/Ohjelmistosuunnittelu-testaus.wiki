@@ -88,7 +88,15 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 [Opiskelijan käyttötapaus](https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Opiskelijan-k%C3%A4ytt%C3%B6tapaus)
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-Tietokone jossa netti
+
+| ID | Vaatimuksen kuvaus | Kategoria |
+|:-:|:-:|:-:|
+| REQ007 |Tiedostojen uploadaaminen | toiminnallinen|
+| REQ008 | Arvostelu linkkien toiminta loppuu arvostelun jälkeen |toiminnallinen |
+| REQ009 | Käyttäjät kirjataan ulos tietyn aikamäärän poissaolon jälkeen | toiminnallinen |
+| REQ010 | Mahdollisuus jatkaa lomakkeiden täyttöä myöhemmin | toiminnallinen |
+| REQ011 |Sovelluksen pitää pystyä käyttämään JAMK:in tietokantaa | toiminnallinen |
+| REQ012 | Järjestelmään voi kirjautua JAMK:in tunnuksilla | toiminnallinen |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
