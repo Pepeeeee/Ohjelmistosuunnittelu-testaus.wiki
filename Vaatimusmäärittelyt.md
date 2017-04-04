@@ -91,12 +91,16 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 | ID | Vaatimuksen kuvaus | Kategoria |
 |:-:|:-:|:-:|
-| REQ007 |Tiedostojen uploadaaminen | toiminnallinen|
-| REQ008 | Arvostelu linkkien toiminta loppuu arvostelun jälkeen |toiminnallinen |
-| REQ009 | Käyttäjät kirjataan ulos tietyn aikamäärän poissaolon jälkeen | toiminnallinen |
-| REQ010 | Mahdollisuus jatkaa lomakkeiden täyttöä myöhemmin | toiminnallinen |
-| REQ011 |Sovelluksen pitää pystyä käyttämään JAMK:in tietokantaa | toiminnallinen |
-| REQ012 | Järjestelmään voi kirjautua JAMK:in tunnuksilla | toiminnallinen |
+| REQ001 |Tiedostojen uploadaaminen | toiminnallinen|
+| REQ002 | Arvostelu linkkien toiminta loppuu arvostelun jälkeen |toiminnallinen |
+| REQ003 | Käyttäjät kirjataan ulos tietyn aikamäärän poissaolon jälkeen | toiminnallinen |
+| REQ004 | Mahdollisuus jatkaa lomakkeiden täyttöä myöhemmin | toiminnallinen |
+| REQ005 | Sovelluksen pitää pystyä käyttämään JAMK:in tietokantaa | toiminnallinen |
+| REQ006 | Järjestelmään voi kirjautua JAMK:in tunnuksilla | toiminnallinen |
+| REQ007 | Unohtunut salasana pystytään vaihtamaan, samoin nimi/muut tiedot.| Toiminnallinen |
+| REQ008 | Palveluun pääsee muutakin kautta kun kirjoittamalla nimi googleen (elmosta, intrasta, Optimasta, Asiosta jne. | Toiminnallinen |
+| REQ009 | palvelu 24/7 | Toiminnallinen |
+| REQ010 | Opiskelijat eivät näe muiden opiskelijoiden töitä ilman lupaa (ei koske vertaisarvjioijia).|Toiminnallinen|
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
