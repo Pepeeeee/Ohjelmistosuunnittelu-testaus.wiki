@@ -71,6 +71,10 @@ Opinnäytetyöntarkastussysteemin on suunniteltu ensisijaisesti seuraaville käy
 
 ![](https://i.imgur.com/d94SmjH.png)
 
+## Touchpoint Opiskelija
+
+![](https://github.com/Pepeeeee/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/images/Touchpoint.png)
+
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
