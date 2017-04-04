@@ -89,6 +89,10 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 [Arvioija 1. käyttötapaus](https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Arvioija-1.-k%C3%A4ytt%C3%B6tapaus)
 
 [Opiskelijan käyttötapaus](https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Opiskelijan-k%C3%A4ytt%C3%B6tapaus)
+## Opiskelijan käyttötapaus.
+
+![](https://github.com/Pepeeeee/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/images/Minausecase.png?raw=true)
+
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 | ID | Vaatimuksen kuvaus | Kategoria |
