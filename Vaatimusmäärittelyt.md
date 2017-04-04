@@ -81,8 +81,10 @@ Opinnäytetyöntarkastussysteemin on suunniteltu ensisijaisesti seuraaville käy
 
 #### Arvioija 1. kokemukset ohjelman käytöstä.
 
-######## Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
+* Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
 Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+
+![](https://github.com/Pepeeeee/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/images/usecase.png?raw=true)
 
 [Arvioija 1. käyttötapaus](https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Arvioija-1.-k%C3%A4ytt%C3%B6tapaus)
 
