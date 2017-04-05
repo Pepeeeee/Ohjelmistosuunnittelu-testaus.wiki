@@ -18,10 +18,10 @@ Arviointitsydeemit
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Oppilas uploadaa version (?) palveluun
-  * 2   Joku jolla on lupa lukea se,  lukee sen ja kommentoi sitä
+  * 1	Oppilas on uploadannut version (?) palveluun
+  * 2   Arvioija eli Joku jolla on lupa lukea se,  lukee sen ja kommentoi sitä
   * 3   Oppilas muokkaa työtään
-  * 4   Joku jolla on lupa lukea se,  lukee sen ja kommentoi sitä
+  * 4   Arvioija,  lukee sen ja kommentoi sitä
   * -
   * -
   * (toisiksi viimeinen step) Arvioijat eivät ole kukaan antanut negatiivistä commenttia vaan ovat antaneet oman arvionsa ja oppilaalle tulee tästä viesti.
@@ -42,5 +42,11 @@ Kaikki ovat tyytyväisiä
 ### Käyttötiheys
 
 Esim. Muutoksia tehdään 0-100/päivässä riippuen oppilaan aktiivisuudesta
+
+### Testit
+
+| Testi | Tulos |
+|:-:|:-:|
+| Arvioija | Arvija hankk
 
 
