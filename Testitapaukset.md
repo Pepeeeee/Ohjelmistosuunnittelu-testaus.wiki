@@ -29,3 +29,10 @@ Tiedoston lataaminen
 Mahdollista jatkaa arviointia / lomakkeen täyttöä myöhemmin
 * Perustuu  REQ004 
 
+| Testi | Tulos |
+|:-:|:-:|
+| Arvioija unohtaa tallentaa arviointinsa | Ohjelma muistuttaa että tallenna |
+| Arvioija ei laita arviointi kenttään mitään | Ohjelma sanoo että laita nyt edes jotakin |
+| Arvioija laittaa sekavaa tekstiä | OK! |
+| Arvioija haluaa tallentaa arviointinsa, muttei halua lähettää sitä vielä opiskelijalle | Tallentaa sen keskeneräisenä |
+
