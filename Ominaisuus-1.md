@@ -47,6 +47,6 @@ Esim. Muutoksia tehdään 0-100/päivässä riippuen oppilaan aktiivisuudesta
 
 | Testi | Tulos |
 |:-:|:-:|
-| Arvioija | Arvija hankk
+| Arvioija Arvioi työn mutta unohtaa tallentaa | Arvija hankk
 
 
