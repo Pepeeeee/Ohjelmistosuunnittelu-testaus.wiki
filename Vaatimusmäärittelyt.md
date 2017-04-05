@@ -169,4 +169,4 @@ Standalone
 
 *Lähteet*
 
-No vittu omasta päästäni
+Omasta päästäni
