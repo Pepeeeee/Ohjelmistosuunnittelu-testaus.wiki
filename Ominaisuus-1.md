@@ -42,3 +42,7 @@ Kaikki ovat tyytyväisiä
 ### Käyttötiheys
 
 Esim. Muutoksia tehdään 0-100/päivässä riippuen oppilaan aktiivisuudesta
+
+### Testapaukset
+[Testit](https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Testitapaukset)
+
