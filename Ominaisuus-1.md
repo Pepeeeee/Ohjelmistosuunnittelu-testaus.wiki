@@ -42,11 +42,3 @@ Kaikki ovat tyytyväisiä
 ### Käyttötiheys
 
 Esim. Muutoksia tehdään 0-100/päivässä riippuen oppilaan aktiivisuudesta
-
-### Testit
-
-| Testi | Tulos |
-|:-:|:-:|
-| Arvioija Arvioi työn mutta unohtaa tallentaa | Arvija hankk
-
-
