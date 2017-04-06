@@ -37,7 +37,8 @@ Askel ja odotettu tulos
  
 ### Huomioitava testin aikana
 
-* 
+* Huomioi 1: Kirjautuminen ei saa kestää pitempään kuin 5s
+* Huomioi 2: Kirjautuneen nimen tulee näkyä tervetuloviestissä.
 
 ### Testin lopputilanne (End-State)
 
