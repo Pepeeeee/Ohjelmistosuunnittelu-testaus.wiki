@@ -150,11 +150,9 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ## Testitapaukset
 
-* [Testi1]()
-* [Testi2]()
-* [Testi3]()
-* [Testi4]()
-* [Testi5]()
+* [Testi1](https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Testitapaus-1)
+* [Testi2](https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Testitapaus-2)
+* [Testi3](https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Testitapaus-3)
 
 
 # Palvelun/ohjelmiston arkkitehtuuri 
