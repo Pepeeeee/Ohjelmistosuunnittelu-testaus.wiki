@@ -37,10 +37,4 @@ Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siit
 Esim. Muutoksia voidaan tehdä pari päivittäin tai viikoittain, riippuen oppilaan aktiivisuudesta.
 
 ### Testit
-| Testi | Tulos |
-|:-:|:-:|
-| Käyttäjä painaa upload valitsematta tiedostoa | Käyttäjälle ilmoitetaan että valitse tiedosto |
-| Käyttäjä painaa upload tiedostoon joka ei ole 'word' tiedosto | Käyttäjälle ilmoitetaan valitse oikea tiedosto |
-| Käyttäjä uploadaa tyhjän word tiedoston | OK! |
-| Käyttäjä uploadaa oikean tiedoston oikeassa muodossa | OK! |
-
+[testitapaus 1](https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Testitapaus-2)
