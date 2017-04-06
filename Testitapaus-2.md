@@ -14,7 +14,7 @@ Opinnäytetyön lataaminen palveluun.
 
 ### Lähde testille
 
-Perustuu (Ominaisuus 2)[https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Ominaisuus-2]
+Perustuu [Ominaisuus 2](https://github.com/Pepeeeee/Ohjelmistosuunnittelu-testaus/wiki/Ominaisuus-2)
 
 * Järjestelmään voi ladata word-Tiedoston.
 
