@@ -29,9 +29,11 @@ Askel ja odotettu tulos
 
 1. Käyttäjä painaa upload valitsematta tiedostoa --> Käyttäjälle ilmoitetaan että valitse tiedosto
 
-2. Järjestelmä tarkistaa että tiedosto on validi eli word-tiedosto.
+2. Käyttäjä valitsee mielestään oikean tiedoston.
 
-3. Järjestelmä ilmoittaa käyttäjälle että tiedoston on nyt ladattu palvelimelle arvosteltavaksi.
+3. Järjestelmä tarkistaa että tiedosto on validi eli word-tiedosto.
+
+4. Järjestelmä ilmoittaa käyttäjälle että tiedoston on nyt ladattu palvelimelle arvosteltavaksi.
 
  
  
