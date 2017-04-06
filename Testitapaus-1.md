@@ -26,6 +26,7 @@ REQ006
 
 
 Askel ja odotettu tulos
+
  1.Käyttäjä painaa 'Kirjaudu' Nappia. --> Aukeaa kirjautumis-sivu.
 
  2. Käyttäjä Kirjoittaa käyttäjätunnuksen --> Järjestelmä tunnistaa sen  validiksi
