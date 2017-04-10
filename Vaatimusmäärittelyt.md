@@ -116,18 +116,18 @@ Opinnäytetyöntarkastussysteemin on suunniteltu ensisijaisesti seuraaville käy
 
 ### Luotettavuus?
 
-| Luotettavuus | gategoria | vastaaja |
+| Luotettavuus | Vaatimuksen kuvaus | Kategoria |
 |:-:|:-:|:-:|
-| Palvelu on suojattu salasanalla | Turvallisuus | sinä itse |
-| Palvelussa on virustorjunta ohjelma | turvallisuus | google |
+| REQ001 | Käyttäjän syötteiden siivous |Tietoturva |
+| REQ002 | Käyttäjän tietojen salaus | Tietoturva |
 
 
 ### Käytettävyys
-| Käytettävyys |
-|:-:|
-| Helppo |
-| Yksinkertainen|
-| kuten sinäkin |
+| ID | Käytettävyys | Kategoria |
+|:-:|:-:|:-:|
+| REQ061 | Lokalisaatio Suomi, Ruotsi, Englanti | Käytettävyys |
+| REQ062 | Näkörajoitteisillekin soveltuva käyttöliittymä | Käytettävyys |
+| REQ063 | Selkeät virheilmoitukset | Käytettävyys |
 
 
 ## Palvelu MockUp-prototyyppi
