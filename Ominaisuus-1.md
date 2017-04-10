@@ -3,7 +3,7 @@
 Arviointitsydeemit
 
 ### Usecase
-![](https://github.com/Pepeeeee/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/images/USEKASE2222.png?raw=true)
+![](https://github.com/Pepeeeee/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/images/Usekase1.png)
 
 ### Laatija	Petri Penttinen
 
