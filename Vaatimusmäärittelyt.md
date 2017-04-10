@@ -69,7 +69,7 @@ Opinnäytetyöntarkastussysteemin on suunniteltu ensisijaisesti seuraaville käy
 
 ## Asiakaspolku (Customer Journey)
 
-![](https://i.imgur.com/d94SmjH.png)
+![https://i.imgur.com/d94SmjH.png](https://github.com/Pepeeeee/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/images/Palvelupolku.png)
 
 ## Touchpoint Opiskelija
 
